@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace = "com.orgista.openpdf"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.orgista.openpdf"
